@@ -1,0 +1,135 @@
+/* ---- GENERAL ---- */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f7f7f7;
+    color: #333;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+.content {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+/* ---- NAVBAR ---- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e3d59;
+    padding: 15px 25px;
+    color: white;
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    opacity: 0.7;
+}
+
+/* ---- HERO ---- */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: #1e3d59;
+    color: white;
+}
+
+.profil-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+/* ---- CARDS ---- */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+/* ---- SKILLS LIST ---- */
+.skills {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    background: #e8eef3;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* ---- CONTACT FORM ---- */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.contact-form button {
+    margin-top: 10px;
+    padding: 12px;
+    background: #1e3d59;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #162c43;
+}
+
+/* ---- PORTFOLIO ---- */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* ---- FOOTER ---- */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #1e3d59;
+    color: white;
+    margin-top: 30px;
+}

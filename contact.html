@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Cosmin</h1>
+            <ul class="nav-links">
+                <li><a href="home.html">Acasă</a></li>
+                <li><a href="about.html">Despre mine</a></li>
+                <li><a href="portfolio.html">Portofoliu</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Contactează-mă</h2>
+        <p>Pentru orice întrebare, îmi poți trimite un email completând formularul de mai jos.</p>
+
+        <!-- FORMULAR MAILTO -->
+        <form action="mailto:semoncosmin14@gmail.com" method="GET" enctype="text/plain" class="contact-form">
+
+            <label for="subject">Subiect:</label>
+            <input type="text" id="subject" name="subject" placeholder="Subiectul mesajului" required>
+
+            <label for="body">Mesaj:</label>
+            <textarea id="body" name="body" placeholder="Scrie mesajul aici..." required></textarea>
+
+            <button type="submit">Trimite mesaj</button>
+        </form>
+
+        <p class="alt-mail">
+            Sau scrie-mi direct: 
+            <a href="mailto:semoncosmin14@gmail.com?subject=Salut%20Cosmin&body=Am%20o%20întrebare">semoncosmin14@gmail.com</a>
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Cosmin — Toate drepturile rezervate.</p>
+    </footer>
+
+</body>
+</html>
